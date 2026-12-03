@@ -1,0 +1,6 @@
+{
+  "name": "FIS Quotation Manager",
+  "description": "Industrial condition monitoring and rotating equipment reliability quotation platform for Furious Industrial Solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
